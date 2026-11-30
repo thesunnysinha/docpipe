@@ -78,7 +78,7 @@ observability = [
     "opentelemetry-instrumentation-fastapi>=0.48b0",
 ]
 phoenix = ["arize-phoenix>=5.0"]
-http = ["httpx>=0.28,<0.29"]
+http = ["httpx>=0.28,<0.30"]
 rag = ["langchain-community>=0.3", "langchain-classic>=0.1", "rank-bm25>=0.2"]
 rag-redis = ["redis>=5.0,<9"]
 mcp-server = ["fastmcp>=4.0.0,<5"]
